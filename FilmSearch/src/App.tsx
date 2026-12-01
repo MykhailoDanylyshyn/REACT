@@ -80,7 +80,7 @@ export default function App() {
             {isError && (
                 <p className="message error">
                     {error.message.includes('Too many results')
-                    ? 'Занадто багато результатів. Уточніть назву фільму.'
+                    ? 'Нажаль сервіс не сприймає українську мову.'
                     : error.message}
                 </p>
             )}
