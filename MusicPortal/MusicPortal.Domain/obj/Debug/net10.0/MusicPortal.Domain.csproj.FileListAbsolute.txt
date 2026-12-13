@@ -1,0 +1,13 @@
+D:\Programming\MusicPortal\MusicPortal.Domain\bin\Debug\net10.0\MusicPortal.Domain.deps.json
+D:\Programming\MusicPortal\MusicPortal.Domain\bin\Debug\net10.0\MusicPortal.Domain.dll
+D:\Programming\MusicPortal\MusicPortal.Domain\bin\Debug\net10.0\MusicPortal.Domain.pdb
+D:\Programming\MusicPortal\MusicPortal.Domain\obj\Debug\net10.0\MusicPortal.Domain.csproj.AssemblyReference.cache
+D:\Programming\MusicPortal\MusicPortal.Domain\obj\Debug\net10.0\MusicPortal.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming\MusicPortal\MusicPortal.Domain\obj\Debug\net10.0\MusicPortal.Domain.AssemblyInfoInputs.cache
+D:\Programming\MusicPortal\MusicPortal.Domain\obj\Debug\net10.0\MusicPortal.Domain.AssemblyInfo.cs
+D:\Programming\MusicPortal\MusicPortal.Domain\obj\Debug\net10.0\MusicPortal.Domain.csproj.CoreCompileInputs.cache
+D:\Programming\MusicPortal\MusicPortal.Domain\obj\Debug\net10.0\MusicPortal.Domain.dll
+D:\Programming\MusicPortal\MusicPortal.Domain\obj\Debug\net10.0\refint\MusicPortal.Domain.dll
+D:\Programming\MusicPortal\MusicPortal.Domain\obj\Debug\net10.0\MusicPortal.Domain.pdb
+D:\Programming\MusicPortal\MusicPortal.Domain\obj\Debug\net10.0\ref\MusicPortal.Domain.dll
+D:\Programming\MusicPortal\MusicPortal.Domain\obj\Debug\net10.0\MusicPor.C4020057.Up2Date
